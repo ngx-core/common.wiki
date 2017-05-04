@@ -1,4 +1,4 @@
-### Type
+### Type component
 Get angular component type
 
 ### Usage
