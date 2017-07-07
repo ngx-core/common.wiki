@@ -63,21 +63,21 @@ export class DefaultComponent extends DynamicComponentClass {
   }
   // get private variable class _component with is newely created component
   public component() {
-    return this._variable('_component');
+    return this.__get('__component');
   }
 
   // create component
   public create(component: any): void {
-    this._create(component); // protected method from DynamicComponentClass
+    this.__create(component); // protected method from DynamicComponentClass
   }
   public destroy(): void {
-    this._destroy(); // protected method from DynamicComponentClass
+    this.__destroy(); // protected method from DynamicComponentClass
   }
   public set(key: string | Array<string>) {
-    this._set(key); // protected method from DynamicComponentClass
+    this.__set(key); // protected method from DynamicComponentClass
   }
   public subscribe(key: string, callback?: Function): void {
-    this._subscribe(key, callback); // protected method from DynamicComponentClass
+    this.__subscribe(key, callback); // protected method from DynamicComponentClass
   }
 }
 
